@@ -41,7 +41,7 @@ export default function App() {
             onClick={() => setActiveMenu("dashboard")}
           >
             <LayoutDashboard className="w-4 h-4" />
-            Bảng điều khiển 3
+            Bảng điều khiển 34
           </div>
           <div
             className={`geo-nav-item cursor-pointer flex items-center gap-2 ${activeMenu === "chat" ? "geo-nav-item-active" : ""}`}
